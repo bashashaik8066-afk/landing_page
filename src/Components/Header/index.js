@@ -17,13 +17,13 @@ function Header() {
         </ul>
 
         <div className='menu'>
-          <a href="#box">
+          <a href="/box">
             <i className="fa-solid fa-bars"></i>
           </a>
         </div>
 
         <div className='hidden-menu' id='box'>
-          <a href="#box" className='end'>
+          <a href="/box" className='end'>
             <i className="fa-solid fa-xmark"></i>
           </a>
 
@@ -107,7 +107,7 @@ function Header() {
           </div>
         </div>
 
-        <div className='view'><a href="#">View All Products </a></div>
+        <div className='view'><a href="/box">View All Products </a></div>
 
       
         <div className='sections-container'>
@@ -185,27 +185,27 @@ function Header() {
             </p>
 
             <div className='icons1'>
-              <a href="#box"><i className="fa-brands fa-instagram"></i></a>
-              <a href="#box"><i className="fa-brands fa-tiktok"></i></a>
-              <a href="#box"><i className="fa-brands fa-square-x-twitter"></i></a>
+              <a href="/box"><i className="fa-brands fa-instagram"></i></a>
+              <a href="/box"><i className="fa-brands fa-tiktok"></i></a>
+              <a href="/box"><i className="fa-brands fa-square-x-twitter"></i></a>
             </div>
           </div>
 
           <div className='footers'>
             <h3>Quick Links</h3>
             <ul>
-              <li><a href="#box">Shopping Info</a></li>
-              <li><a href="#box">Returns</a></li>
-              <li><a href="#box">Student Perks</a></li>
+              <li><a href="/box">Shopping Info</a></li>
+              <li><a href="/box">Returns</a></li>
+              <li><a href="/box">Student Perks</a></li>
             </ul>
           </div>
 
           <div className='footers'>
             <h3>Support</h3>
             <ul>
-              <li><a href="#box">Support</a></li>
-              <li><a href="#box">Contact Us</a></li>
-              <li><a href="#box">Privacy Policy</a></li>
+              <li><a href="/box">Support</a></li>
+              <li><a href="/box">Contact Us</a></li>
+              <li><a href="/box">Privacy Policy</a></li>
             </ul>
           </div>
         </div>
