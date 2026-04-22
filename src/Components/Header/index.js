@@ -1,6 +1,7 @@
 import './index.css'
 import '@fortawesome/fontawesome-free/css/all.min.css'
 
+
 function Header() {
   return (
     <>
@@ -22,7 +23,7 @@ function Header() {
         </div>
 
         <div className='hidden-menu' id='box'>
-          <a href="#" className='end'>
+          <a href="#box" className='end'>
             <i className="fa-solid fa-xmark"></i>
           </a>
 
@@ -184,27 +185,27 @@ function Header() {
             </p>
 
             <div className='icons1'>
-              <a href="#"><i className="fa-brands fa-instagram"></i></a>
-              <a href="#"><i className="fa-brands fa-tiktok"></i></a>
-              <a href="#"><i className="fa-brands fa-square-x-twitter"></i></a>
+              <a href="#box"><i className="fa-brands fa-instagram"></i></a>
+              <a href="#box"><i className="fa-brands fa-tiktok"></i></a>
+              <a href="#box"><i className="fa-brands fa-square-x-twitter"></i></a>
             </div>
           </div>
 
           <div className='footers'>
             <h3>Quick Links</h3>
             <ul>
-              <li><a href="#">Shopping Info</a></li>
-              <li><a href="#">Returns</a></li>
-              <li><a href="#">Student Perks</a></li>
+              <li><a href="#box">Shopping Info</a></li>
+              <li><a href="#box">Returns</a></li>
+              <li><a href="#box">Student Perks</a></li>
             </ul>
           </div>
 
           <div className='footers'>
             <h3>Support</h3>
             <ul>
-              <li><a href="#">Support</a></li>
-              <li><a href="#">Contact Us</a></li>
-              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#box">Support</a></li>
+              <li><a href="#box">Contact Us</a></li>
+              <li><a href="#box">Privacy Policy</a></li>
             </ul>
           </div>
         </div>
